@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="دعوتي Dawati: دعوات زفاف ومناسبات إلكترونية فاخرة في رابط واحد."><title>دعوتي | Dawati — دعوات زفاف إلكترونية فاخرة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@300;400;500;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0b08; --bg2:#151109; --panel:#1a150c; --line:rgba(212,175,55,.28);
+  --gold:#d4af37; --gold2:#f3df9a; --gold-deep:#a8821f;
+  --ivory:#f6efdd; --muted:#c9bd9e; --dim:#9a8f74;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ivory);overflow-x:hidden}
+.serif{font-family:'Amiri',serif}
+.latin{font-family:'Cormorant Garamond',serif}
+.container{max-width:1180px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:14px;color:var(--gold);font-weight:500;font-size:15px;letter-spacing:.5px}
+.kicker::before,.kicker::after{content:"";height:1px;width:44px;background:linear-gradient(90deg,transparent,var(--gold))}
+.kicker::after{background:linear-gradient(90deg,var(--gold),transparent)}
+h2.sec-title{font-family:'Amiri',serif;font-size:46px;font-weight:700;line-height:1.35;margin:16px 0 12px;color:var(--ivory)}
+p.sec-sub{color:var(--muted);font-size:18px;line-height:1.9;max-width:640px}
+.center{text-align:center}
+.center .sec-sub{margin:0 auto}
+
+/* NAV */
+nav{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(13,11,8,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo .ar{font-family:'Amiri',serif;font-size:30px;font-weight:700;background:linear-gradient(120deg,var(--gold2),var(--gold) 60%,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo .en{font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:5px;color:var(--dim);text-transform:uppercase}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;transition:color .25s}
+.nav-links a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:none;transition:transform .25s,box-shadow .25s;font-family:'Tajawal',sans-serif}
+.btn-gold{background:linear-gradient(135deg,var(--gold2) 0%,var(--gold) 45%,var(--gold-deep) 100%);color:#241a05;box-shadow:0 8px 30px rgba(212,175,55,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(212,175,55,.4)}
+.btn-ghost{background:transparent;color:var(--gold2);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--gold);transform:translateY(-2px)}
+.btn-sm{padding:10px 22px;font-size:14px}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 90px;background:
+  radial-gradient(1100px 550px at 85% -10%,rgba(212,175,55,.14),transparent 60%),
+  radial-gradient(800px 500px at 5% 110%,rgba(212,175,55,.08),transparent 55%),
+  linear-gradient(180deg,#0d0b08 0%,#131008 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero-eyebrow{color:var(--gold);font-size:16px;font-weight:500;letter-spacing:1px;margin-bottom:18px}
+.hero h1{font-family:'Amiri',serif;font-size:64px;font-weight:700;line-height:1.5;margin-bottom:22px}
+.hero h1 .gold{background:linear-gradient(120deg,var(--gold2) 10%,var(--gold) 55%,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--muted);font-size:19px;line-height:2;max-width:540px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:42px}
+.hero-chips{display:flex;gap:26px;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:9px;color:var(--dim);font-size:14.5px;font-weight:500}
+.chip svg{width:19px;height:19px;flex:none}
+.orn{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);margin:0 auto 6px}
+.orn span{height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn span:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* PHONE MOCKUP */
+.phone-wrap{display:flex;justify-content:center;position:relative}
+.phone-wrap::before{content:"";position:absolute;inset:-8% -12%;background:radial-gradient(closest-side,rgba(212,175,55,.22),transparent 70%);filter:blur(10px)}
+.phone{position:relative;width:300px;background:#0f0d09;border:1px solid rgba(212,175,55,.45);border-radius:44px;padding:14px;box-shadow:0 40px 90px rgba(0,0,0,.65),inset 0 0 0 1px rgba(0,0,0,.8)}
+.phone .notch{width:110px;height:24px;background:#0f0d09;border:1px solid rgba(212,175,55,.25);border-top:none;border-radius:0 0 16px 16px;margin:0 auto 10px}
+.screen{background:linear-gradient(180deg,#171307,#211a0c 55%,#171307);border-radius:32px;padding:26px 20px 30px;text-align:center;border:1px solid rgba(212,175,55,.2)}
+.screen .together{font-family:'Cormorant Garamond',serif;letter-spacing:4px;font-size:11px;color:var(--dim);text-transform:uppercase}
+.screen .frame{margin:18px auto 14px;width:150px;height:150px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative}
+.screen .frame::after{content:"";position:absolute;inset:7px;border:1px dashed rgba(212,175,55,.5);border-radius:50%}
+.screen .frame .mono{font-family:'Amiri',serif;font-size:56px;color:var(--gold2)}
+.screen .names{font-family:'Amiri',serif;font-size:34px;font-weight:700;color:var(--ivory);margin:6px 0 2px}
+.screen .names .amp{color:var(--gold);font-size:26px;margin:0 6px}
+.screen .tag{font-size:12.5px;color:var(--dim);letter-spacing:1px;margin-bottom:16px}
+.count{display:flex;justify-content:center;gap:10px;margin-bottom:20px}
+.count div{background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.3);border-radius:12px;padding:8px 0;width:56px}
+.count b{display:block;font-size:19px;color:var(--gold2);font-family:'Cormorant Garamond',serif}
+.count i{font-style:normal;font-size:10.5px;color:var(--dim)}
+.screen .open{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold) 50%,var(--gold-deep));color:#241a05;font-weight:800;font-size:13.5px;padding:11px 30px;border-radius:999px}
+
+/* TEMPLATES */
+.tpl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.tpl{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .3s,border-color .3s}
+.tpl:hover{transform:translateY(-8px);border-color:var(--gold)}
+.tpl .art{height:250px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.tpl .art .inner{text-align:center;position:relative;z-index:2}
+.tpl .art .inner .n{font-family:'Amiri',serif;font-size:34px;font-weight:700}
+.tpl .art .inner .t{font-size:12px;letter-spacing:3px;margin-top:8px;opacity:.75}
+.tpl-a{background:radial-gradient(circle at 50% 20%,#3a2c10,#1a1408 70%)}
+.tpl-a .n{color:var(--gold2)}
+.tpl-b{background:radial-gradient(circle at 50% 20%,#241f2e,#100d16 70%)}
+.tpl-b .n{color:#e6dff5}
+.tpl-c{background:radial-gradient(circle at 50% 20%,#3a1720,#1c0b10 70%)}
+.tpl-c .n{color:#f2d3d3}
+.tpl .art::before{content:"❧";position:absolute;font-size:150px;opacity:.07;color:#fff;font-family:'Amiri',serif}
+.tpl .meta{padding:20px 22px;display:flex;align-items:center;justify-content:space-between}
+.tpl .meta h3{font-family:'Amiri',serif;font-size:22px;color:var(--ivory)}
+.tpl .meta span{font-size:12.5px;color:var(--gold);border:1px solid var(--line);padding:5px 14px;border-radius:999px}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:34px 24px;text-align:center;position:relative;transition:border-color .3s}
+.step:hover{border-color:var(--gold)}
+.step .num{font-family:'Amiri',serif;font-size:44px;font-weight:700;background:linear-gradient(160deg,var(--gold2),var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.step h3{font-size:19px;margin:14px 0 10px;color:var(--ivory)}
+.step p{color:var(--muted);font-size:14.5px;line-height:1.9}
+.alt{background:linear-gradient(180deg,#100d07,#0d0b08)}
+
+/* FEATURES */
+.feat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:56px}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 18px;text-align:center;transition:transform .3s,border-color .3s}
+.feat:hover{transform:translateY(-5px);border-color:var(--gold)}
+.feat .ic{width:52px;height:52px;margin:0 auto 14px;border-radius:14px;background:rgba(212,175,55,.1);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.feat .ic svg{width:24px;height:24px}
+.feat h4{font-size:15.5px;color:var(--ivory);margin-bottom:7px}
+.feat p{font-size:12.5px;color:var(--dim);line-height:1.8}
+
+/* PRICING */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px;align-items:stretch}
+.plan{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:40px 32px;position:relative;display:flex;flex-direction:column}
+.plan.hot{border-color:var(--gold);background:linear-gradient(180deg,#20190b,#151109);box-shadow:0 24px 70px rgba(212,175,55,.14)}
+.plan .badge{position:absolute;top:-15px;right:50%;transform:translateX(50%);background:linear-gradient(135deg,var(--gold2),var(--gold-deep));color:#241a05;font-size:12.5px;font-weight:800;padding:7px 20px;border-radius:999px;white-space:nowrap}
+.plan h3{font-family:'Amiri',serif;font-size:26px;color:var(--ivory);margin-bottom:8px}
+.plan .desc{font-size:14px;color:var(--dim);line-height:1.9;margin-bottom:22px;min-height:52px}
+.plan .price{font-family:'Amiri',serif;font-size:44px;font-weight:700;color:var(--gold2);margin-bottom:4px}
+.plan .price small{font-size:16px;color:var(--dim);font-family:'Tajawal',sans-serif;font-weight:400}
+.plan ul{list-style:none;margin:24px 0 30px;flex:1}
+.plan li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--muted);padding:7px 0;line-height:1.7}
+.plan li svg{width:17px;height:17px;flex:none;margin-top:3px}
+.plan .btn{justify-content:center}
+
+/* TESTIMONIALS */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.testi{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:34px 28px;position:relative}
+.testi::before{content:"”";position:absolute;top:14px;left:24px;font-family:'Amiri',serif;font-size:80px;color:rgba(212,175,55,.18);line-height:1}
+.testi p{color:var(--muted);font-size:15.5px;line-height:2;margin-bottom:22px}
+.testi .who{display:flex;align-items:center;gap:13px}
+.testi .avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold-deep));display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-weight:700;color:#241a05;font-size:19px}
+.testi .who b{display:block;color:var(--ivory);font-size:15px}
+.testi .who span{font-size:12.5px;color:var(--gold)}
+.stars{color:var(--gold);letter-spacing:3px;font-size:13px;margin-bottom:14px}
+
+/* CTA */
+.cta{background:radial-gradient(700px 340px at 50% 0%,rgba(212,175,55,.16),transparent 65%),#100d07;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cta h2{font-family:'Amiri',serif;font-size:48px;margin:14px 0 16px}
+.cta p{color:var(--muted);font-size:18px;line-height:2;max-width:560px;margin:0 auto 36px}
+
+/* FOOTER */
+footer{padding:60px 0 34px;background:#0a0806}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;margin-bottom:44px}
+.foot-grid p{color:var(--dim);font-size:14.5px;line-height:2;margin-top:14px;max-width:340px}
+.foot-grid h4{color:var(--gold2);font-size:16px;margin-bottom:18px}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:11px}
+.foot-grid a{color:var(--muted);text-decoration:none;font-size:14.5px}
+.foot-grid a:hover{color:var(--gold2)}
+.copy{border-top:1px solid rgba(212,175,55,.15);padding-top:26px;text-align:center;color:var(--dim);font-size:13.5px}
+
+/* FLOATING MESSENGER */
+.float-msg{position:fixed;bottom:26px;left:26px;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold-deep));display:flex;align-items:center;justify-content:center;box-shadow:0 12px 34px rgba(212,175,55,.4);z-index:60}
+.float-msg svg{width:28px;height:28px}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero p.lead{margin:0 auto 36px}
+  .hero-ctas,.hero-chips{justify-content:center}
+  .hero h1{font-size:44px}
+  .tpl-grid,.price-grid,.testi-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .feat-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+  h2.sec-title{font-size:34px}
+  .foot-grid{grid-template-columns:1fr}
+  .cta h2{font-size:34px}
+  section{padding:70px 0}
+}
+
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
+.vcard{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;display:block;transition:transform .3s,border-color .3s}
+.vcard:hover{transform:translateY(-6px);border-color:var(--gold)}
+.vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-bottom:1px solid var(--line)}
+.vcard .vmeta{padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.vcard .vmeta h3{font-family:'Amiri',serif;font-size:20px;color:var(--ivory);font-weight:700}
+.vcard .vmeta span{font-size:12px;color:var(--gold);border:1px solid var(--line);padding:4px 12px;border-radius:999px;white-space:nowrap}
+.vwrap{position:relative;line-height:0}
+.vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;background:rgba(13,11,8,.5);border:1px solid rgba(212,175,55,.55);color:var(--gold2);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(3px);transition:background .25s,transform .25s}
+.vplay:hover{background:rgba(13,11,8,.75);transform:translate(-50%,-50%) scale(1.06)}
+@media(max-width:1000px){.vgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.vgrid{grid-template-columns:repeat(2,1fr);gap:14px}.vcard .vmeta{padding:12px 12px}.vcard .vmeta h3{font-size:17px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="container nav-in">
+    <div class="logo"><span class="ar">دعوتي</span><span class="en">Dawati</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html#templates">القوالب</a></li>
+      <li><a href="index.html#how">إزاي بنشتغل</a></li>
+      <li><a href="index.html#features">المميزات</a></li>
+      <li><a href="index.html#pricing">الباقات</a></li>
+          </ul>
+    <a href="https://m.me/61597015619389" target="_blank" rel="noopener" class="btn btn-gold btn-sm">اطلب دعوتك</a>
+  </div>
+</nav>
+<section id="library" style="padding-top:130px">
+  <div class="container center">
+    <div class="kicker">القوالب</div>
+    <h2 class="sec-title">مكتبة قوالب دعوتي</h2>
+    <p class="sec-sub">ستاشر قالب فيديو، كل واحد بشكل وستايل مختلف. تختاروا اللي يعجبكم وإحنا نظبط الأسماء والتاريخ والمكان عليه.</p>
+    <div class="vgrid">
+      <div class="vcard"><div class="vwrap"><video src="tpl-01.mp4" poster="tpl-01.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>وردٌ ودفء</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-02.mp4" poster="tpl-02.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>ليلٌ ملكي</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-03.mp4" poster="tpl-03.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>نقاء</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-04.mp4" poster="tpl-04.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>أوكالبتوس</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-05.mp4" poster="tpl-05.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>فيروز</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-06.mp4" poster="tpl-06.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>لافندر</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-07.mp4" poster="tpl-07.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>سنابل</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-08.mp4" poster="tpl-08.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>سما الليل</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-09.mp4" poster="tpl-09.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>خوخ</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-10.mp4" poster="tpl-10.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>نخيل</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-11.mp4" poster="tpl-11.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>أندلس</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-12.mp4" poster="tpl-12.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>واحة</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-13.mp4" poster="tpl-13.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>ديوان</h3><span>فرح</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-14.mp4" poster="tpl-14.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>ليلة الحنّة</h3><span>حنة</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-15.mp4" poster="tpl-15.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>خُطوبة</h3><span>خطوبة</span></div></div>
+      <div class="vcard"><div class="vwrap"><video src="tpl-16.mp4" poster="tpl-16.jpg" preload="none" playsinline muted></video><button class="vplay" aria-label="شغل الفيديو"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div><div class="vmeta"><h3>كتب كتاب</h3><span>كتب كتاب</span></div></div>
+    </div>
+    <div style="margin-top:52px">
+      <a href="https://m.me/61597015619389" target="_blank" rel="noopener" class="btn btn-gold">اطلب قالبك على الماسنجر ←</a>
+    </div>
+    <p class="sec-sub" style="margin-top:22px;font-size:15px">الأسماء والتواريخ في الفيديوهات أمثلة توضيحية بس، وبتتغير على تفاصيلكم.</p>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="ar">دعوتي</span><span class="en">Dawati</span></div>
+        <p>دعوات زفاف ومناسبات إلكترونية فاخرة، مصممة تتفتح على أي موبايل وتفضل ذكرى جميلة ليكم ولضيوفكم.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html#templates">القوالب</a></li>
+          <li><a href="index.html#how">إزاي بنشتغل</a></li>
+          <li><a href="index.html#pricing">الباقات</a></li>
+                  </ul>
+      </div>
+      <div>
+        <h4>تواصل معانا</h4>
+        <ul>
+          <li><a href="https://m.me/61597015619389" target="_blank" rel="noopener">ماسنجر الصفحة</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61597015619389" target="_blank" rel="noopener">صفحتنا على فيسبوك</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© ٢٠٢٦ دعوتي — Dawati. جميع الحقوق محفوظة. صُنع بحب للمناسبات السعيدة ✦</div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.vplay').forEach(function(b){
+  b.addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    var v=b.parentElement.querySelector('video');
+    v.controls=true;v.muted=false;v.play();b.remove();
+  });
+});
+</script>
+</body>
+</html>
